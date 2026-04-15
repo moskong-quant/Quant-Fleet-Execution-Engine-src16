@@ -1,4 +1,4 @@
-# 🎯 src16: Multi-Account Fleet Mean Reversion Engine
+# 🎯 Quant-Fleet Execution Engine (src16)
 
 **High-Performance FX Execution System | GPU-Accelerated Backtesting | Real-time Auditing**
 
@@ -11,12 +11,19 @@ This repository showcases **src16**, a production-grade quantitative trading sys
 - **Anti-Fragile Risk Framework:** Integrated a **Global Circuit Breaker** that halts execution at 25% equity drawdown and a persistent **Heartbeat** monitoring system for 24/7 reliability.
 
 ## 📂 Repository Structure
-- `/core`: High-performance CUDA kernels for indicator calculation and backtest engines.
-- `/live`: Production-ready MT5 execution bridge featuring dynamic lot sizing and spread filtering.
-- `/scripts`: Data preprocessing pipelines and grid search automation tools.
-
-## 🧠 Philosophy: Built on "Market Scars"
-Most systems fail due to "vanity metrics." **src16** is built on the hard-earned lessons of slippage traps and regime shifts. It prioritizes **Capital Preservation (Max Drawdown)** over raw profit, ensuring the engine survives the chaos of live markets.
-
----
-*Note: Sensitive parameters and proprietary alpha configurations have been omitted from this public showcase. All logic demonstrated uses dummy parameters for IP protection.*
+### 📂 Detailed Directory Tree
+```text
+Quant_Fleet_Execution_Engine_src16/
+|-- core/
+|   |-- engine_bb_base.py      (CUDA Kernel Logic)
+|   |-- indicators_bb_base.py  (GPU Math/Indicators)
+|   +-- structure.py           (Market Structure Logic)
+|-- scripts/
+|   |-- 01_preprocess.py       (Data Pipeline)
+|   |-- 02_run_backtest.py     (Grid Search Runner)
+|   +-- 20_compounding.py      (Risk Simulation)
+|-- live/
+|   |-- live_executor.py       (Execution Bridge)
+|   |-- live_config.py.example (Config Template)
+|   +-- README.md              (MT5 API Docs)
++-- README.md                  (Main Documentation)
